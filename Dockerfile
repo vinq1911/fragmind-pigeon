@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-FROM --platform=linux/arm64 golang:1.22-alpine AS build
+FROM --platform=linux/arm64 golang:1.26.12-alpine AS build
 WORKDIR /src
 COPY . .
 RUN --mount=type=cache,target=/go/pkg/mod \
