@@ -5,7 +5,7 @@ go 1.26.0
 toolchain go1.26.12
 
 require (
-	github.com/quic-go/quic-go v0.66.0
+	github.com/quic-go/quic-go v0.67.0
 	github.com/vinq1911/gorch v0.0.0-20260413164244-079abbd6d4b6
 	golang.org/x/sys v0.51.0
 )
